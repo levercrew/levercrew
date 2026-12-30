@@ -1,3 +1,5 @@
+[![LeverCrew, AI marketing agency for ecommerce and logistics](https://www.levercrew.com/og/default.jpg)](https://www.levercrew.com/)
+
 # LeverCrew: AI marketing agency for ecommerce and logistics
 
 **Practitioners-led growth and marketing AI systems for your business.** More buyers, less manual work.
